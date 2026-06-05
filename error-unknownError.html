@@ -1,0 +1,59 @@
+<!-- FULL VERSION -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archive</title>
+  <link rel="stylesheet" href="link-transfer.css">
+  <link rel="stylesheet" href="assets/preset.css">
+</head>
+<body>
+  <!-- THIS CSS/STYLE CODE ONLY FOR THIS HTML FILE -->
+  <!-- PLEASE DO NOT CHANGE ANYTHING -->
+  <style>
+    .masthead .error-msg {
+      font-weight: bolder;
+      font-size: 1.2em;
+    }
+  </style>
+  <div class="site-header">
+    <div class="top-strip">
+      <span>8jxaaa - Error Page (1a00)</span>
+    </div>
+
+    <div class="masthead">
+      <div class="title-box">
+        <span class="error-msg">There was an unknown error occured</span>
+        <a class="btn-trf" href="index.html"><<< Back</a>
+      </div>
+    </div>
+    <span class="masthead-span">best viewed on computer</span>
+    <span class="masthead-version">v0.19</span>
+  </div>
+
+  
+
+  <div class="error-backdrop hidden" id="websiteError" role="alertdialog" aria-modal="true" aria-labelledby="websiteErrorTitle" aria-describedby="websiteErrorMessage">
+    <div class="error-window" role="document">
+      <div class="error-titlebar">
+        <span id="websiteErrorTitle">Website Error</span>
+        <button type="button" id="websiteErrorClose" aria-label="Close website error">X</button>
+      </div>
+      <div class="error-body">
+        <div class="error-icon" aria-hidden="true">!</div>
+        <div>
+          <p id="websiteErrorMessage">A website error happened.</p>
+          <p class="error-path" id="websiteErrorSource"></p>
+        </div>
+      </div>
+      <div class="error-actions">
+        <button type="button" id="websiteErrorOk">OK</button>
+        <button type="button" id="websiteErrorReload">Reload</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

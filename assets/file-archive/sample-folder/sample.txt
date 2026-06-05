@@ -1,0 +1,3 @@
+This is a sample file for the LanthOS File Archive.
+
+You can replace this text or add more files by editing the file archive data in script.js.
